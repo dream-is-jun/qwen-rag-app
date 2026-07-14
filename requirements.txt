@@ -1,0 +1,7 @@
+streamlit
+langchain-core
+langchain-openai
+langchain-community
+langchain-chroma
+langchain-text-splitters
+pypdf
